@@ -1,0 +1,2 @@
+Customers must submit a formal request to close their account.
+Accounts with pending balances cannot be closed.
